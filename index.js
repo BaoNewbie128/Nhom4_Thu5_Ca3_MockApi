@@ -134,6 +134,7 @@ btnSave.onclick = (e) => {
         .then((student) => {
           if (student.name == name) {
             text.value = "";
+            phones.value = "";
             idStudents = -1;
             elementNameForUpdate.innerText = student.name;
             elementPhoneForUpdate.innerText = student.phone;
